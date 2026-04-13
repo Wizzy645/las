@@ -37,7 +37,7 @@ export default function Footer() {
               </svg>
             </a>
             <a
-              href="https://instagram.com/lasvegasestateltd"
+              href="https://www.instagram.com/lasvegasestatehq/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-8 h-8 flex items-center justify-center bg-white/5 hover:bg-gradient-to-br hover:from-[#f09433] hover:to-[#c22bcf] border border-white/10 transition-all duration-300 text-white/40 hover:text-white hover:border-transparent"
